@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+target/
+*.log
+.idea/
+.vscode/
+.DS_Store
+backend/src/main/resources/static/

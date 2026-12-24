@@ -1,0 +1,21 @@
+{
+  "name": "hattaex-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HattaEx — Personal Finance & Subscription Management SaaS Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.1",
+    "@vitejs/plugin-react": "5.1.2"
+  }
+}
