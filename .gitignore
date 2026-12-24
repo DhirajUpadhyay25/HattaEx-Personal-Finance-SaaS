@@ -1,4 +1,5 @@
 .env
+.gitignore
 .env.*
 !.env.example
 node_modules/
